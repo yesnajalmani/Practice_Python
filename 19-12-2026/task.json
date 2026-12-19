@@ -1,0 +1,47 @@
+[
+    {
+        "id": 101,
+        "name": "yesna",
+        "engilsh_marks": 99,
+        "hindi_marks": 80,
+        "maths_marks": 90,
+        "percentage": "89.67%",
+        "hobby": "cooking"
+    },
+    {
+        "id": 102,
+        "name": "afreen",
+        "engilsh_marks": 89,
+        "hindi_marks": 90,
+        "maths_marks": 89,
+        "percentage": "89.33%",
+        "hobby": "dancing"
+    },
+    {
+        "id": 103,
+        "name": "bhuri",
+        "engilsh_marks": 79,
+        "hindi_marks": 89,
+        "maths_marks": 90,
+        "percentage": "86.00%",
+        "hobby": "sticthing"
+    },
+    {
+        "id": 104,
+        "name": "ibra",
+        "engilsh_marks": 80,
+        "hindi_marks": 78,
+        "maths_marks": 89,
+        "percentage": "82.33%",
+        "hobby": "playing"
+    },
+    {
+        "id": 105,
+        "name": "hamza",
+        "engilsh_marks": 80,
+        "hindi_marks": 90,
+        "maths_marks": 80,
+        "percentage": "83.33%",
+        "hobby": "gaming "
+    }
+]
